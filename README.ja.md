@@ -14,7 +14,7 @@
 | **できること** | テーマの説明、商品写真、ブランド参照画像から、スクロールを止めるイベントポスター、プロモーションバナー、SNSグラフィックを作成。強い視覚階層、カテゴリー別スタイリング、テキストスペースを確保。 |
 | **モデル** | Qwen Image 3.0、MiniMax H3 Image、Qwen Image 2.0 Fast、Qwen Image 3.0 Pro、GPT Image 2.5 Flare、GPT Image 2.5 Sunburst、GPT Image 2、Wan Image 2.7 Fast、Qwen Image 2.0 Pro、Wan Image 2.7 Pro、Gemini Nano Banana 3、Wan 3.0 Video、Wan 2.7、MiniMax H3、Seedance 2.0 Mini、HappyHorse 1.1、Seedance 2.0 Fast、Seedance 2.0、Wan 3.0 Video Prime、Seedance 2.5、HappyWan、HappyWan Prime |
 | **動作要件** | Python 3.10 以上と、`SKILL.md` を読み込めるエージェント |
-| **費用** | インストールは無料。生成のたびに Beatra アカウントのクレジットを消費しますが、課金されるのは、その生成を明示的に依頼したとき、または確認カードを承認したときだけです。 |
+| **費用** | インストールは無料。新規 Beatra アカウントには有効期限なしの初期クレジット 600 が付与されます（カード登録不要）。自動更新なしの買い切り制：Starter $9.90（17,000 クレジット・30 日間）または有効期限なしの追加パック $5（7,500 クレジット）から。課金は、その生成を明示的に依頼したとき、または価格カードを承認したときのみ実行されます。 |
 | **対応エージェント** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/hero.webp" width="800" alt="短いブリーフから生成した 2:3 のポスター 3 枚：架空のインディーミュージックナイト Marigold Static、架空の Little Quince Bakehouse の季節限定パン発売、架空の Tidelane Dev Meetup のミニマルな開発者ミートアップ。Beatra AI で生成。"></p>
@@ -30,6 +30,12 @@
 このスキルは `ai-poster-maker` としても知られています（インストール名：`poster-design-studio`）。
 
 ## インストール
+
+Beatra のリモート MCP サーバーに直接接続する場合（標準 MCP OAuth によるブラウザサインイン、または SSH／コンテナ向けの[デバイス認証](https://docs.beatra.ai/ja/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=ai-poster-maker-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 [`skills`](https://skills.sh) CLI を使う場合：
 
